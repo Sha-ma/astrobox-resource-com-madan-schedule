@@ -1,0 +1,38 @@
+{
+  "item": {
+    "id": "com.madan.schedule",
+    "restype": "quick_app",
+    "name": "环间本地日程",
+    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert实现本地提醒",
+    "preview": [
+      "media/cover-1200x800.png",
+      "media/screenshot-1-home.png",
+      "media/screenshot-2-edit.png",
+      "media/screenshot-3-about.png"
+    ],
+    "icon": "media/icon-512.webp",
+    "cover": "media/cover-3x2-stacked.webp",
+    "author": [
+      {
+        "name": "bandbbs_230727",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.madan.schedule.release.1.0.0.rpk",
+      "versionCode": 13
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.madan.schedule.release.1.0.0.rpk",
+      "versionCode": 13
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
