@@ -24,12 +24,18 @@
     "xmb9p": {
       "version": "1.0.2",
       "file_name": "downloads/com.madan.schedule.1.0.2.rpk",
-      "versionCode": 15
+      "versionCode": 16
     },
     "xmb10p": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.madan.schedule.1.0.2.rpk",
-      "versionCode": 15
+      "version": "1.0.4",
+      "file_name": "downloads/com.madan.schedule.1.0.4.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "修复OS4上无法删除日程的问题"
+        }
+      ]
     }
   },
   "ext": {
