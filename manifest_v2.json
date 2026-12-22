@@ -27,10 +27,14 @@
       "versionCode": 16
     },
     "xmb10p": {
-      "version": "1.0.4",
-      "file_name": "downloads/com.madan.schedule.1.0.4.rpk",
-      "versionCode": 18,
+      "version": "1.0.11",
+      "file_name": "downloads/com.madan.schedule.1.0.11.rpk",
+      "versionCode": 25,
       "updatelogs": [
+        {
+          "version": "1.0.11",
+          "content": "修复10pro 键盘显示容器不固定 导致显示缺失的问题"
+        },
         {
           "version": "1.0.4",
           "content": "修复OS4上无法删除日程的问题"
