@@ -19,7 +19,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "反馈交流群",
+      "url": "https://qm.qq.com/q/enW8WruKCk",
+      "icon": "wechat-logo"
+    }
+  ],
   "downloads": {
     "xmb9p": {
       "version": "1.1.0",
