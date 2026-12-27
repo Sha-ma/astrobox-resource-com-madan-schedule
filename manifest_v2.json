@@ -3,7 +3,7 @@
     "id": "com.madan.schedule",
     "restype": "quick_app",
     "name": "环间本地日程",
-    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert实现本地提醒",
+    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert实现本地提醒\n现已支持焦点通知",
     "preview": [
       "media/cover-1200x800.png",
       "media/screenshot-1-home.png",
@@ -22,14 +22,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.madan.schedule.1.0.2.rpk",
-      "versionCode": 16
+      "version": "1.1.0",
+      "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
+      "versionCode": 30
     },
     "xmb10p": {
-      "version": "1.0.11",
-      "file_name": "downloads/com.madan.schedule.1.0.11.rpk",
-      "versionCode": 25,
+      "version": "1.1.0",
+      "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
+      "versionCode": 30,
       "updatelogs": [
         {
           "version": "1.0.11",
