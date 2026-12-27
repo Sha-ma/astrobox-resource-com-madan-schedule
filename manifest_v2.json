@@ -24,13 +24,23 @@
     "xmb9p": {
       "version": "1.1.0",
       "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
-      "versionCode": 30
+      "versionCode": 30,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "更新焦点通知"
+        }
+      ]
     },
     "xmb10p": {
       "version": "1.1.0",
       "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
       "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "更新焦点通知"
+        },
         {
           "version": "1.0.11",
           "content": "修复10pro 键盘显示容器不固定 导致显示缺失的问题"
