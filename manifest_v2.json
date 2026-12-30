@@ -3,7 +3,7 @@
     "id": "com.madan.schedule",
     "restype": "quick_app",
     "name": "环间本地日程",
-    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert实现本地提醒\n现已支持焦点通知",
+    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert 相配合 实现本地提醒\n现已支持焦点通知",
     "preview": [
       "media/cover-1200x800.png",
       "media/screenshot-1-home.png",
@@ -48,14 +48,26 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0-band11.rpk",
-      "versionCode": 30
+      "version": "1.1.1",
+      "file_name": "downloads/com.madan.schedule.1.1.1-band11.rpk",
+      "versionCode": 31,
+      "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "更新无法安装的问题"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0-band11.rpk",
-      "versionCode": 30
+      "version": "1.1.1",
+      "file_name": "downloads/com.madan.schedule.1.1.1-band11.rpk",
+      "versionCode": 31,
+      "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "更新无法安装的问题"
+        }
+      ]
     },
     "xmb10": {
       "version": "1.1.0",
@@ -71,14 +83,16 @@
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ],
       "recommended": [
         {
           "type": "resource",
           "id": "madan_alert"
-        },
-        {
-          "type": "resource",
-          "id": "canopus_manager"
         }
       ]
     }
