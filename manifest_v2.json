@@ -2,7 +2,7 @@
   "item": {
     "id": "com.madan.schedule",
     "restype": "quick_app",
-    "name": "环间本地日程（新年特别版）",
+    "name": "环间本地日程",
     "description": "新年特别版！！！\n环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert 相配合 实现本地提醒\n现已支持焦点通知",
     "preview": [
       "media/01_首页_日程列表.png",
