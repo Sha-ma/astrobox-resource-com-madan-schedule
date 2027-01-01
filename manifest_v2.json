@@ -2,16 +2,19 @@
   "item": {
     "id": "com.madan.schedule",
     "restype": "quick_app",
-    "name": "环间本地日程",
-    "description": "环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert 相配合 实现本地提醒\n现已支持焦点通知",
+    "name": "环间本地日程（新年特别版）",
+    "description": "新年特别版！！！\n环间本地日程 支持本地新建，编辑提醒事项\n通过Canopus模块：madan_alert 相配合 实现本地提醒\n现已支持焦点通知",
     "preview": [
-      "media/cover-1200x800.png",
-      "media/screenshot-1-home.png",
-      "media/screenshot-2-edit.png",
-      "media/screenshot-3-about.png"
+      "media/01_首页_日程列表.png",
+      "media/02_新建与编辑日程.png",
+      "media/03_重复设置.png",
+      "media/04_日期选择器.png",
+      "media/05_时间选择器.png",
+      "media/07_关于与设置_上.png",
+      "media/09_测试与诊断_上.png"
     ],
     "icon": "media/icon-512.webp",
-    "cover": "media/cover-1200x800.png",
+    "cover": "media/cover-1200x800.webp",
     "author": [
       {
         "name": "bandbbs_230727",
@@ -28,15 +31,25 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
-      "versionCode": 30
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0-9p.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0.rpk",
-      "versionCode": 30,
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        },
         {
           "version": "1.0.11",
           "content": "修复10pro 键盘显示容器不固定 导致显示缺失的问题"
@@ -48,10 +61,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.1",
-      "file_name": "downloads/com.madan.schedule.1.1.1-band11.rpk",
-      "versionCode": 31,
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0-band11.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        },
         {
           "version": "1.1.1",
           "content": "更新无法安装的问题"
@@ -59,10 +76,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.1",
-      "file_name": "downloads/com.madan.schedule.1.1.1-band11.rpk",
-      "versionCode": 31,
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0-band11.rpk",
+      "versionCode": 40,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        },
         {
           "version": "1.1.1",
           "content": "更新无法安装的问题"
@@ -70,26 +91,36 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0-band10.rpk",
-      "versionCode": 30
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0-band10.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.madan.schedule.1.1.0-band10.rpk",
-      "versionCode": 30
+      "version": "2.0.0",
+      "file_name": "downloads/com.madan.schedule.2.0.0-band10.rpk",
+      "versionCode": 40,
+      "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "UI重构"
+        }
+      ]
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
-      "required": [
+      "recommended": [
         {
           "type": "resource",
           "id": "canopus_manager"
-        }
-      ],
-      "recommended": [
+        },
         {
           "type": "resource",
           "id": "madan_alert"
